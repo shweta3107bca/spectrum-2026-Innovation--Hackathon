@@ -1,16 +1,34 @@
-# React + Vite
+# 🚀 Spectrum 2026 – The Innovation Hackathon
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the official repository of **Team Vortex Viper** for **Spectrum 2026 – The Innovation Hackathon**, organized by **Dr. Virendra Swarup Institute of Professional Studies (VSIPS)** in collaboration with **Dr. Virendra Swarup Institute of Computer Studies (VSICS), Kanpur**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 About the Project
+This project was conceptualized, designed, and developed during the Spectrum 2026 Hackathon to address real-world problem statements through practical, scalable, and user-centric technology solutions.
 
-## React Compiler
+### ✨ Key Highlights
+- **Rapid Prototyping:** Built end-to-end functionality within strict hackathon timelines.
+- **Problem-Solving Focus:** Engineered to deliver a practical and impactful user experience.
+- **Team Collaboration:** Developed through seamless coordination, agile workflow, and peer review.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+*(यहाँ अपनी टेक्नोलॉजी के नाम रखें, बाकी हटा दें)*
+- **Frontend:** HTML5, CSS3, JavaScript, React.js / Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB / SQL
+- **Tools:** Git, GitHub, VS Code
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 👥 Team Details
+- **Team Name:** Team Vortex Viper
+- **Event:** Spectrum 2026 – The Innovation Hackathon
+- **Host Institutions:** VSIPS & VSICS, Kanpur
+
+---
+
+## 📄 Certificate & Recognition
+Successfully participated in Spectrum 2026 (30 September – 1 October 2026) and earned a Certificate of Participation for innovation, teamwork, and technical execution.
