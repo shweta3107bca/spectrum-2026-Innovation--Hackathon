@@ -15,7 +15,7 @@ This project was conceptualized, designed, and developed during the Spectrum 202
 ---
 
 ## 🛠️ Tech Stack
-*(यहाँ अपनी टेक्नोलॉजी के नाम रखें, बाकी हटा दें)*
+
 - **Frontend:** HTML5, CSS3, JavaScript, React.js / Tailwind CSS
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB / SQL
